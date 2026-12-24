@@ -1,6 +1,9 @@
 <p align="center">
   <a href="https://codbox.net">
-    <img src="https://raw.githubusercontent.com/codbox-xyz/.github/main/profile/assets/logo.svg" alt="Codbox" width="272">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codbox-xyz/.github/main/profile/assets/logo-dark.svg">
+      <img src="https://raw.githubusercontent.com/codbox-xyz/.github/main/profile/assets/logo-light.svg" alt="Codbox" width="180">
+    </picture>
   </a>
 </p>
 
