@@ -8,7 +8,8 @@
 
 <p align="center">
   <a href="https://codbox.net">Website</a> ·
-  <a href="https://www.linkedin.com/company/codbox">LinkedIn</a>
+  <a href="https://www.linkedin.com/company/codbox">LinkedIn</a> ·
+  <a href="https://www.reddit.com/r/Codbox/">Reddit</a>
 </p>
 
 ## Who we are
