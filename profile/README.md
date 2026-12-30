@@ -14,15 +14,16 @@
 
 ## Who we are
 
-Codbox is a software company that designs, automates and operates the platforms modern teams depend on. We turn complex systems into reliable, self-running foundations, so you can ship faster and scale with confidence.
+Codbox builds and manages the infrastructure and platforms that software and AI teams run on, so your team can stay focused on the product.
 
 ## What we do
 
-- **Cloud infrastructure:** design and automation of the platforms your software runs on
-- **DevOps and CI/CD:** delivery pipelines that take code from commit to production
-- **MLOps and AIOps:** machine learning in production, and AI applied to operations
-- **Reliability:** day-to-day platform operations
+Our work covers four areas. In infrastructure, we design and automate the foundations your software runs on. In DevOps, we build the delivery pipelines that take code from commit to production, and we operate the platform day to day once it is live. In AI, we build AI agents, run MLOps and AIOps, and build the infrastructure and platforms that AI workloads need. In security, we review and harden platforms, both new ones and those already in production.
+
+## What you get
+
+A platform built to stay available and to scale as your product grows, with security built in from the design stage.
 
 ## Work with us
 
-Building a platform, or need one to run more reliably? Get in touch at [codbox.net](https://codbox.net).
+Planning a new platform, scaling an existing one, or bringing AI into production? Write to [contact@codbox.net](mailto:contact@codbox.net).
